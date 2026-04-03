@@ -1,0 +1,11 @@
+@startuml
+
+[*] --> LOCKED
+
+LOCKED --> UNLOCKED : coin / unlock
+LOCKED --> LOCKED : push / alarm
+
+UNLOCKED --> LOCKED : push / lock
+UNLOCKED --> UNLOCKED : coin / thank_you
+
+@enduml

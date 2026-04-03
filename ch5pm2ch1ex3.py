@@ -1,0 +1,1 @@
+sequence = [10, 9, 8, 7, 6, 5, "FAULT", 3, 2, 1, "LAUNCH"]
